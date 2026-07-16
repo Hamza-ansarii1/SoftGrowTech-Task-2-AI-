@@ -55,7 +55,7 @@ SoftGrowTech-Task-2-AI/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/SoftGrowTech-Task-2-AI.git
+git clone https://github.com/Hamza-ansarii1/SoftGrowTech-Task-2-AI-/tree/main
 ```
 
 ### Install Dependencies
